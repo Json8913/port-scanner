@@ -1,5 +1,7 @@
 # Port Scanner
 
+[![Tests](https://github.com/Json8913/port-scanner/actions/workflows/checks.yml/badge.svg?branch=main)](https://github.com/Json8913/port-scanner/actions/workflows/checks.yml)
+
 I built a Python TCP connect scanner for loopback and private IP addresses. It reports open ports and looks up their names in the local service database. Use it only on systems you own or have permission to scan.
 
 ## Run it
